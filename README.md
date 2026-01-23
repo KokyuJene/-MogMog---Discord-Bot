@@ -1,8 +1,8 @@
 **[Japanese]** | [[English]](https://github.com/KokyuJene/MogMog-Discordbot/blob/main/English_README.md)
 
 # もぐもぐ | MogMog - Discord Bot
-Discordサーバーに行くと[#宣伝]チャンネルをよく見かけますよね?<br><br>
-そこで頭おかしい量の同じような分がツラツラ並べられているのをよく目にするかと思います。<br><br>
+Discordサーバーを作成すると[#宣伝]チャンネルを作るサーバーが多いと思います。<br><br>
+しかし作ったらただただそこで頭おかしい量の同じような分がツラツラ並べられているのをよく目にするかと思います。<br><br>
 それを...**私がもぐもぐ食べてあげましょう。**<br>
 
 そんなボットです。

@@ -1,9 +1,10 @@
 [[Japanese]](https://github.com/KokyuJene/MogMog-Discordbot/blob/main/README.md) | **[English]**
 # MogMog | もぐもぐ - Discord Bot
-You often see [#Promotion] channels when you join a Discord server, right?  
-And you’ve probably seen an insane amount of similar posts lined up one after another.  
+You probably see a lot of servers with a [#Promotion] channel when you’re on Discord.  
 
-Well... **I’m here to "Munch Munch" (MogMog) and eat them all up for you.** That’s what this bot is all about.
+But more often than not, those channels are just flooded with an insane, endless stream of the exact same posts over and over again.  
+
+That’s where I come in... **I’ll "Nom Nom" (MogMog) and eat those messy posts right up for you!**
 
 ## Main Features
 - **Duplicate Promotion Check** Checks if a promotion post is too similar to past posts.  
