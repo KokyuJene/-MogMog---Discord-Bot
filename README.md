@@ -30,29 +30,31 @@ Discordサーバーを作成すると[#宣伝]チャンネルを作るサーバ�
 ### `/set`<br>
 <small>ここからすべてが始まります</small>
 
-**gengo**<br>
-<small>- 言語設定</small>
- >jp_mogmog<br>
- >jp_normal<br>
- >en_mogmog<br>
- >en_normal
+**`gengo`**<br><small>- 言語設定</small>
+ > `jp_mogmog`<br>
+ > `jp_normal`<br>
+ > `en_mogmog`<br>
+ > `en_normal`<br>
 
-**senden**<br>
-<small>- 宣伝チャンネルを設定</small>
+**`senden`**<br><small>- 宣伝チャンネルを設定</small>
 
-**maxtext**<br>
-<small>- 全チャンネルでの文字数制限を設定</small>
+<br>
 
-**maxtext_senden**<br>
-<small>- 宣伝チャンネルでの文字数制限を設定</small>
+**`maxtext`**<br><small>- 全チャンネルでの文字数制限を設定</small>
 
-**admin_role_add**<br>
-<small>- 回避ロールを設定可能</small>
- >*ロール一覧*
+<br>
 
- **admin_role_remove**<br>
-<small>- 回避ロールを削除</small>
- >*ロール一覧*
+**`maxtext_senden`**<br><small>- 宣伝チャンネルでの文字数制限を設定</small>
+
+<br>
+
+**`admin_role_add`**<br><small>- 回避ロールを設定可能</small>
+ >*`ロール一覧`*
+
+<br>
+
+**`admin_role_remove`**<br><small>- 回避ロールを削除</small>
+ >*`ロール一覧`*
 
 ---
 
@@ -60,5 +62,9 @@ Discordサーバーを作成すると[#宣伝]チャンネルを作るサーバ�
 <small>わからない?もぐもぐかみ砕いて説明してあげるね!</small>
 
 ---
-気になってきましたか?
-ぜひサーバーに招待してみてください!<br>
+気になってきましたか?<br>
+[ぜひサーバーに招待してみてください!](
+https://discord.com/oauth2/authorize?client_id=1463841964008149122&permissions=1511828842496&integration_type=0&scope=applications.commands+bot)
+
+---
+© 高級ジェネ™ & Super Hiko14 & MogMog All rights reserved.

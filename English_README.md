@@ -29,23 +29,25 @@ That’s where I come in... **I’ll "Nom Nom" (MogMog) and eat those messy post
 ### `/set`  
 <small>Everything starts here</small>
 
-**gengo** <small>- Language Settings</small>
- > jp_mogmog  
- > jp_normal  
- > en_mogmog  
- > en_normal  
+**`gengo`** <small>- Language Settings</small>
+ > `jp_mogmog`<br>
+ > `jp_normal`<br>
+ > `en_mogmog`<br>
+ > `en_normal`<br>
 
-**senden** <small><br>- Set the promotion channel</small>
+**`senden`** <small><br>- Set the promotion channel</small>
 
-**maxtext** <small><br>- Set the character limit for all channels</small>
+**`maxtext`** <small><br>- Set the character limit for all channels</small>
 
-**maxtext_senden** <small><br>- Set the character limit for the promotion channel</small>
+**`maxtext_senden`** <small><br>- Set the character limit for the promotion channel</small>
 
-**admin_role_add** <small><br>- Add a bypass role</small>
- > *Role list*
+**`admin_role_add`** <small><br>- Add a bypass role</small>
+ > *`Role list`*
 
-**admin_role_remove** <small><br>- Remove a bypass role</small>
- > *Role list*
+<br>
+
+**`admin_role_remove`** <small><br>- Remove a bypass role</small>
+ > *`Role list`*
 
 ---
 
@@ -53,5 +55,9 @@ That’s where I come in... **I’ll "Nom Nom" (MogMog) and eat those messy post
 <small>Confused? I’ll chew it down and break it into bite-sized pieces for you!</small>
 
 ---
-Interested?  
-Give it a try and invite MogMog to your server!
+Interested?<br>
+[Give it a try and invite MogMog to your server!](
+https://discord.com/oauth2/authorize?client_id=1463841964008149122&permissions=1511828842496&integration_type=0&scope=applications.commands+bot)
+
+---
+© 高級ジェネ™ & Super Hiko14 & MogMog All rights reserved.
