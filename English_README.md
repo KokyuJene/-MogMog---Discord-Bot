@@ -1,6 +1,6 @@
 [[Japanese]](https://github.com/KokyuJene/MogMog-Discordbot/blob/main/README.md) | **[English]**
-# MogMog | もぐもぐ - Discord Bot<br>
-(MogMog#6161 is the real one)
+# MogMog | もぐもぐ - Discord Bot
+(MogMog#6161 is the real one)<br>
 You probably see a lot of servers with a [#Promotion] channel when you’re on Discord.  
 
 But more often than not, those channels are just flooded with an insane, endless stream of the exact same posts over and over again.  
