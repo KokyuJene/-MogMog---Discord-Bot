@@ -1,5 +1,5 @@
 [[Japanese]](https://github.com/KokyuJene/MogMog-Discordbot/blob/main/README.md) | **[English]**
-# MogMog | もぐもぐ - Discord Bot
+# MogMog | もぐもぐ - Discord Bot<br>
 (MogMog#6161 is the real one)
 You probably see a lot of servers with a [#Promotion] channel when you’re on Discord.  
 
