@@ -7,6 +7,7 @@ from difflib import SequenceMatcher
 from collections import defaultdict
 import asyncio
 import datetime
+from discord.ext import tasks
 
 load_dotenv()
 
@@ -164,11 +165,26 @@ def calculate_similarity(text1: str, text2: str) -> float:
     return SequenceMatcher(None, text1, text2).ratio()
 
 
+@tasks.loop(hours=1)
+async def update_status():
+    await bot.wait_until_ready()
+    guild_count = len(bot.guilds) # client ではなく bot に変更
+    # 「○個のサーバーでもぐもぐ中」と表示
+    game = discord.Game(f"{guild_count}個のサーバーでもぐもぐ中！")
+    await bot.change_presence(status=discord.Status.online, activity=game)
+
+# 2. Botの定義 (すでにある bot = commands.Bot を利用)
+# (ここは既存のコードのままでOKですが、名前を bot に統一します)
+
 @bot.event
 async def on_ready():
     print(f'{bot.user.name} ({bot.user.id}) でログインしました')
-    print('------')
     
+    # ループを開始
+    if not update_status.is_running():
+        update_status.start()
+    
+    print('------')
     for name, emoji_str in EMOJIS.items():
         emoji_id = int(emoji_str.split(':')[-1].rstrip('>'))
         emoji = bot.get_emoji(emoji_id)
@@ -492,6 +508,8 @@ async def on_message(message: discord.Message):
             guild_history.pop(0)
     
     await bot.process_commands(message)
+
+
 
 
 if __name__ == '__main__':
